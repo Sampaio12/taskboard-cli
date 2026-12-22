@@ -43,6 +43,6 @@ Environment: Python 3.12.3, pytest in an isolated venv, `pip install -e .`. Resu
 | T-37 | Audit D4: column creation appears in the activity log | column.create recorded | regression test | PASSOU |
 | T-38 | Audit D6: activity --limit must be positive | ValidationError for -5 | regression test | PASSOU |
 
-## Independent audit (MUSE ELITE)
+## Independent audit (VOID ELITE)
 
 First audit verdict: FAIL — 6 defects (2 High in import validation/error handling, 1 Medium cross-board move, 3 Low). All 6 were fixed, 8 regression tests were added (34 → 42 tests, 42/42 passing) and the auditor's exact repro cases were re-run clean (bad-priority import now exits 2 with `error:`, no board is created, missing import file exits 2).
